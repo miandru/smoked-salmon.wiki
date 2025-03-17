@@ -54,3 +54,17 @@ echo "alias ss='\"\$HOME/.smoked-salmon/.venv/bin/salmon\"'" >> ~/.bashrc && sou
 # You are now ready to enjoy the powers of salmon to print all the available commands.
 ss -h
 ```
+
+## Qobuz APP_ID and USER_AUTH_TOKEN
+
+1. Create an account on [Qobuz](https://www.qobuz.com).
+2. Open the [Qobuz Web Player](https://play.qobuz.com).
+3. Open the Developer Tools in your browser (usually by pressing `F12` or right-clicking on the page and selecting "Inspect").
+4. Navigate to the "Network" tab in the Developer Tools.
+5. Reload the Web Player with the Developer Tools open.
+6. Look for an XHR/websocket request named `auth`.
+7. Click on the `auth` request.
+8. In the "Request Headers" section, locate `X-App-id` and `X-User-Auth-Token`.
+9. Copy the values of `X-App-id` and `X-User-Auth-Token` into your configuration file.
+
+This will enable Qobuz in smoked-salmon
