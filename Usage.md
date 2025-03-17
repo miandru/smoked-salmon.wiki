@@ -31,6 +31,7 @@ Commands:
 ## Setup and Updating
 
 Follow the [installation guide](https://github.com/miandru/smoked-salmon/wiki/Installation).
+All of the different configuration options can be found [here](https://github.com/miandru/smoked-salmon/wiki/Configuration)
 
 #### To update run the following commands
 ```bash
