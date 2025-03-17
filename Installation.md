@@ -45,11 +45,11 @@ uv run salmon migrate
 
 Instead of navigating to the directory of the project to run `salmon` whenever you want to upload something, you can create a shell alias that lets you run salmon from any directory with a simple and short command.
 
-The following will create the command `ss` for salmon and make it available globally on your linux installation.
+The following will create the the alias `salmon` which in turn will enable `salmon` as a command globally.
 
 ```bash
 # Creates an alias for salmon and enables it. change to .zshrc if using zsh.
-echo "alias ss='\"\$HOME/.smoked-salmon/.venv/bin/salmon\"'" >> ~/.bashrc && source ~/.bashrc
+echo "alias salmon='\"\$HOME/.smoked-salmon/.venv/bin/salmon\"'" >> ~/.bashrc && source ~/.bashrc
 
 # You are now ready to enjoy the powers of salmon to print all the available commands.
 ss -h
