@@ -29,7 +29,7 @@ The following commands will install smoked-salmon to `~/.smoked-salmon` and have
 git clone https://github.com/miandru/smoked-salmon ~/.smoked-salmon
 
 # Then we change directory to where salmon was cloned to and copy the example config
-cd ~/.smoked-salmon && cp ~/.smoked-salmon/config.txt.py ~/.smoked-salmon/config.py
+cd ~/.smoked-salmon && cp ~/.smoked-salmon/config.py.txt ~/.smoked-salmon/config.py
 
 # Use your text editor of choice to edit config.py
 nano ~/.smoked-salmon/config.py
