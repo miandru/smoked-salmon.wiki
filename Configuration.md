@@ -1,4 +1,4 @@
-# Smoked-Salmon Configuration Options
+# smoked-salmon Configuration Options
 
 ## Required Configuration Options
 
