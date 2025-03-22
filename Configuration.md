@@ -78,6 +78,7 @@
 | `SEARCH_LIMIT` | Integer | `3` | Maximum number of results to show per metadata source. |
 | `QOBUZ_APP_ID` | String | `None` | Found on qobuz in your auth response when logged in to the web-player |
 | `QOBUZ_USER_AUTH_TOKEN` | String | `None` | Found on qobuz in your auth response when logged in to the web-player |
+| `TIDAL_TOKEN` | String | `None` | Found on tidal |
 | `TIDAL_SEARCH_REGIONS` | List[String] | `['DE', 'NZ', 'US', 'GB']` | Regions to search on Tidal. |
 | `TIDAL_FETCH_REGIONS` | List[String] | `None` | Regions to use for fetching Tidal metadata. |
 | `USER_AGENT` | String | `'salmon uploading tools, maintained by lights'` | User agent for sites with API policies. |
