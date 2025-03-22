@@ -52,6 +52,7 @@
 | `REVIEW_AS_COMMENT_TAG` | Boolean | `True` | Include reviews in comment tag for each track. |
 | `STRIP_USELESS_VERSIONS` | Boolean | `True` | Remove descriptors like "Original Mix" from track titles. |
 | `ADD_EDITION_TITLE_TO_ALBUM_TAG` | Boolean | `True` | Add edition titles like "Remastered" to album tag. |
+| `EMPTY_TRACK_COMMENT_TAG` | Boolean | `False` | Removes track tag comments before upload |
 
 ## Upload Process Options
 
