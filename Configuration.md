@@ -76,13 +76,41 @@
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
 | `SEARCH_LIMIT` | Integer | `3` | Maximum number of results to show per metadata source. |
-| `QOBUZ_APP_ID` | String | `None` | Found on qobuz in your auth response when logged in to the web-player |
-| `QOBUZ_USER_AUTH_TOKEN` | String | `None` | Found on qobuz in your auth response when logged in to the web-player |
-| `TIDAL_TOKEN` | String | `None` | Found on tidal |
+| `QOBUZ_APP_ID` | String | `None` | Found on qobuz in your auth response when logged in to the web-player (see below) |
+| `QOBUZ_USER_AUTH_TOKEN` | String | `None` | Found on qobuz in your auth response when logged in to the web-player (see below) |
+| `TIDAL_TOKEN` | String | `None` | Found on tidal in your events response when logged in to the web-player (see below) |
 | `TIDAL_SEARCH_REGIONS` | List[String] | `['DE', 'NZ', 'US', 'GB']` | Regions to search on Tidal. |
 | `TIDAL_FETCH_REGIONS` | List[String] | `None` | Regions to use for fetching Tidal metadata. |
 | `USER_AGENT` | String | `'salmon uploading tools, maintained by lights'` | User agent for sites with API policies. |
 | `SEARCH_EXCLUDED_LABELS` | Set[String] | `None` | Labels to exclude from metadata search results. |
+
+### Qobuz APP_ID and USER_AUTH_TOKEN
+* Create an account on [Qobuz](https://www.qobuz.com/).
+* Open the [Qobuz Web Player](https://play.qobuz.com/).
+* Open the Developer Tools in your browser (usually by pressing F12 or right-clicking on the page and selecting "Inspect").
+* Navigate to the "Network" tab in the Developer Tools.
+* Reload the Web Player with the Developer Tools open.
+* Look for an XHR/websocket request named "auth".
+* Click on the "auth" request.
+* In the "Request Headers" section, locate X-App-id and X-User-Auth-Token.
+* Copy the values of X-App-id and X-User-Auth-Token into your configuration file.
+
+This will enable Qobuz in smoked-salmon.
+Removing both QOBUZ_APP_ID and QOBUZ_USER_AUTH_TOKEN from your config file will disable Qobuz metadata search.
+
+### Tidal TOKEN
+* Create an account on [Tidal](https://tidal.com/).
+* Open the [Tidal Web Player](https://listen.tidal.com/).
+* Open the Developer Tools in your browser (usually by pressing F12 or right-clicking on the page and selecting "Inspect").
+* Navigate to the "Network" tab in the Developer Tools.
+* Start playing any song (with the free tier, it will play 30 seconds of the song, you don't need more)
+* In the "Network" tab of the Developer Tools, look for an XHR request named "events"
+* Click on the "events" request
+* In the "Request Headers" section, locate X-Tidal-Token
+* Copy the values of X-Tidal-Token into your configuration file.
+
+This will enable Tidal in smoked-salmon.
+Removing TIDAL_TOKEN from your config file will disable Tidal metadata search.
 
 ## Description Options
 
